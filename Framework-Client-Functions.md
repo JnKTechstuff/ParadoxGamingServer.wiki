@@ -19,7 +19,6 @@ beep = frontend sound beep
 duration = if NOT thisFrame then this is the duration of the help text
 ```
 
-### ```ExM.TriggerServerCallback(function(callback1, callback2, ...)
-end, optionaldatasent)```
+### ```ExM.TriggerServerCallback(function(callback1, callback2, ...)\n end, optionaldatasent)```
 
 Triggers a callback from the server to the client, useful for grabbing serversided only information
