@@ -1,1 +1,1 @@
-> Format: `[script]` | key | function
+> Format:  `key` | script | function
