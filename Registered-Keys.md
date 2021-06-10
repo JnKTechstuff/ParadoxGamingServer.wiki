@@ -1,1 +1,1 @@
-> TEST
+> Format: `[script] | key | function`
