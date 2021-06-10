@@ -10,7 +10,7 @@ Shows a message on the feed (not used in 3.0)
 ### `ExM.ShowAdvancedNotification()`
 Shows a message on the feed with image (not used in 3.0)
 
-### `ExM.ShowHelpNotification(msg, thisFrame, beep, duration)
+### `ExM.ShowHelpNotification(msg, thisFrame, beep, duration)`
 Shows help text in the top left corner of the screen
 ```
 msg = string
@@ -19,8 +19,8 @@ beep = frontend sound beep
 duration = if NOT thisFrame then this is the duration of the help text
 ```
 
-### `ExM.TriggerServerCallback(function(callback1, callback2, ...)
+### ```ExM.TriggerServerCallback(function(callback1, callback2, ...)
 
-end, optionaldatasent)`
+end, optionaldatasent)```
 
 Triggers a callback from the server to the client, useful for grabbing serversided only information
