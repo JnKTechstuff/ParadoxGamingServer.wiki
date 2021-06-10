@@ -1,4 +1,4 @@
-### ```luaExM.IsPlayerLoaded()```
+### ```lua ExM.IsPlayerLoaded()```
 Returns whether the player is loaded yet
 
 ### ExM.GetPlayerData()
