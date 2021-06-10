@@ -108,7 +108,7 @@ Adds the weapon item to a player's inventory, quality and information are option
 ### `xPlayer.addWeaponComponent(id, weaponComponent)`
 Adds the specified compenent to the metadata of the weapon item.
 
-### `xPlayer.hasWeaponComponent(id, weaponComponent)
+### `xPlayer.hasWeaponComponent(id, weaponComponent)`
 Returns whether or not the weapon item has the weapon component.
 
 ### `xPlayer.removeWeaponComponent()`
