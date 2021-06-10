@@ -4,10 +4,10 @@ Returns whether the player is loaded yet
 ### `ExM.GetPlayerData()`
 Returns the client side framework data
 
-### `ExM.ShowNotification(msg, flash, saveToBrief, hudColorIndex)`
+### `ExM.ShowNotification()`
 Shows a message on the feed (not used in 3.0)
 
-### `ExM.ShowAdvancedNotification(sender, subject, msg, textureDict, iconType, flash, saveToBrief, hudColorIndex)`
+### `ExM.ShowAdvancedNotification()`
 Shows a message on the feed with image (not used in 3.0)
 
 ### `ExM.ShowHelpNotification(msg, thisFrame, beep, duration)
