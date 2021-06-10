@@ -3,6 +3,7 @@
 
 # Vehicle
 `locked` = Vehicle lock status
+
 `disabled` = Keeps vehicle engine off
 
 # Object
