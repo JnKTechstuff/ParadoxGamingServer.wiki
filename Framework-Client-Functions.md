@@ -44,7 +44,7 @@ pedType = usually 4
 ### `ExM.Game.PlayAnim(animDict, animName, upperbodyOnly, duration)`
 Automatically loads and plays animation
 
-### `ExM.Game.GetPedMugshot(ped, transparent)
+### `ExM.Game.GetPedMugshot(ped, transparent)`
 Creates and returns a ped mugshot txd. Must be in scope to be returned.
 ```
 ped = ped id 
@@ -68,7 +68,7 @@ key = string (ParadoxObj4518)
 cb = object id callback
 ```
 
-### `ExM.Game.SpawnLocalObject(model, coords, cb)
+### `ExM.Game.SpawnLocalObject(model, coords, cb)`
 Creates a non-networked object.
 ```
 model = string model name
@@ -82,7 +82,7 @@ Deletes specified vehicle via serverside
 ### `ExM.Game.DeleteObject(object)`
 Deletes specified object via serverside
 
-### `ExM.Game.SpawnVehicle(model, coords, heading, key, cb, networked)
+### `ExM.Game.SpawnVehicle(model, coords, heading, key, cb, networked)`
 Creates a networked vehicle from serverside
 ```
 model = string model name
@@ -93,7 +93,7 @@ cb = vehicle id callback
 networked = ignored for 3.0, still required
 ```
 
-### `ExM.Game.SpawnLocalVehicle(model, coords, heading, cb)
+### `ExM.Game.SpawnLocalVehicle(model, coords, heading, cb)`
 Creates a non-networked vehicle
 ```
 model = string model name
@@ -150,5 +150,5 @@ Requires a list of properties to be generated from `ExM.Game.GetVehiclePropertie
 ### `ExM.tableprint(table)`
 Prints a specified table to console, for debugging
 
-### `RegisterKey('keyboard', 'KEY', 'TEXT TO DISPLAY', function() 'do stuff' end)
+### `RegisterKey('keyboard', 'KEY', 'TEXT TO DISPLAY', function() 'do stuff' end)`
 Registers a key in a function to be used
