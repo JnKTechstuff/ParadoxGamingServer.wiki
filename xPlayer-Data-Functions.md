@@ -45,10 +45,10 @@ Sets a cached steam name for player
 ### `xPlayer.getCharacterName()`
 Returns string of specified player's character name (first last)
 
-### `xPlayer.addAccountMoney(accountName, money)
+### `xPlayer.addAccountMoney(accountName, money)`
 Adds specified amount to player's account
 
-### `xPlayer.removeAccountMoney(accountName, money)
+### `xPlayer.removeAccountMoney(accountName, money)`
 Removes specified amount from player's account
 
 ### `xPlayer.getInventoryItemId(id)`
